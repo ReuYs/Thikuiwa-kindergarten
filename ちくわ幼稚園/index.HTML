@@ -1,0 +1,648 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="田所法人ちくわ学園は、IQ・語学・グローバル人材を育てる次世代型幼稚園です。横浜市の（株）田所大田が運営。" />
+  <title>田所法人ちくわ学園 | 次世代を担う子どもたちへ</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+JP:wght@400;700;900&family=Noto+Sans+JP:wght@300;400;500;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ===== HEADER ===== -->
+  <header class="header" role="banner">
+    <div class="header__inner container">
+      <a href="#" class="header__logo" aria-label="ちくわ学園トップへ">
+        <span class="logo-mark">🌸</span>
+        <div class="logo-text">
+          <span class="logo-name">ちくわ学園</span>
+          <span class="logo-corp">田所法人 | （株）田所大田</span>
+        </div>
+      </a>
+
+      <!-- PC ナビ -->
+      <nav class="header__nav" aria-label="メインナビゲーション">
+        <ul class="nav-list">
+          <li><a href="#about" class="nav-link">学園について</a></li>
+          <li><a href="#classes" class="nav-link">クラス紹介</a></li>
+          <li><a href="#results" class="nav-link">実績</a></li>
+          <li><a href="#voice" class="nav-link">保護者の声</a></li>
+          <li><a href="#faq" class="nav-link">FAQ</a></li>
+          <li><a href="#recruit" class="nav-link">採用情報</a></li>
+        </ul>
+      </nav>
+
+      <a href="#contact" class="btn btn--primary header__cta">お問い合わせ</a>
+
+      <!-- ハンバーガーボタン -->
+      <button class="hamburger" id="hamburgerBtn" aria-label="メニューを開く" aria-expanded="false" aria-controls="mobileMenu">
+        <span class="hamburger__line"></span>
+        <span class="hamburger__line"></span>
+        <span class="hamburger__line"></span>
+      </button>
+    </div>
+
+    <!-- モバイルメニュー -->
+    <nav class="mobile-menu" id="mobileMenu" aria-hidden="true" aria-label="モバイルナビゲーション">
+      <ul class="mobile-menu__list">
+        <li><a href="#about"   class="mobile-menu__link">学園について</a></li>
+        <li><a href="#classes" class="mobile-menu__link">クラス紹介</a></li>
+        <li><a href="#results" class="mobile-menu__link">実績</a></li>
+        <li><a href="#voice"   class="mobile-menu__link">保護者の声</a></li>
+        <li><a href="#faq"     class="mobile-menu__link">FAQ</a></li>
+        <li><a href="#recruit" class="mobile-menu__link">採用情報</a></li>
+        <li><a href="#contact" class="mobile-menu__link mobile-menu__link--cta">お問い合わせ</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- ===== HERO ===== -->
+    <section class="hero" aria-label="メインビジュアル">
+      <div class="hero__bg-decor" aria-hidden="true">
+        <div class="decor-blob decor-blob--1"></div>
+        <div class="decor-blob decor-blob--2"></div>
+        <div class="decor-blob decor-blob--3"></div>
+      </div>
+
+      <div class="hero__inner container">
+        <div class="hero__content">
+          <p class="hero__eyebrow">田所法人 ちくわ学園</p>
+          <h1 class="hero__title">
+            未来は、<br />
+            <span class="hero__title--accent">この子たちの中に</span><br />
+            もう、ある。
+          </h1>
+          <p class="hero__desc">
+            IQを伸ばすだけじゃない。語学・思考力・グローバル感覚——<br class="br-pc" />
+            ちくわ学園では、子どもの「本物の可能性」を引き出す教育を実践します。
+          </p>
+          <div class="hero__actions">
+            <a href="#classes" class="btn btn--primary btn--lg">クラスを見る</a>
+            <a href="#contact" class="btn btn--outline btn--lg">見学を申し込む</a>
+          </div>
+        </div>
+
+        <div class="hero__visual" aria-hidden="true">
+          <div class="hero__card-float hero__card-float--1">
+            <span class="card-icon">🐇</span>
+            <span>IQ100以上クラス</span>
+          </div>
+          <div class="hero__badge">
+            <span class="badge-num">3</span>
+            <span class="badge-label">言語対応</span>
+          </div>
+          <div class="hero__card-float hero__card-float--2">
+            <span class="card-icon">🌍</span>
+            <span>国際教育対応</span>
+          </div>
+          <div class="hero__center-circle">
+            <span>🌸</span>
+            <p>ちくわ<br/>学園</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero__scroll-hint" aria-hidden="true">
+        <span class="scroll-line"></span>
+        <span class="scroll-text">SCROLL</span>
+      </div>
+    </section>
+
+    <!-- ===== ABOUT / 校歌 ===== -->
+    <section class="about section" id="about" aria-labelledby="about-heading">
+      <div class="container">
+        <div class="section-header">
+          <p class="section-eyebrow">Our Philosophy</p>
+          <h2 class="section-title" id="about-heading">学園について</h2>
+        </div>
+
+        <div class="about__grid">
+          <div class="about__text">
+            <p class="about__lead">
+              （株）田所大田が運営する「田所法人ちくわ学園」は、<br />
+              子どもの知性・感性・国際力を最大限に引き出す、<br />
+              次世代型幼稚園です。
+            </p>
+            <p class="about__body">
+              うさぎ・ゾウ・きりん——それぞれのクラスで、子どもが持つ固有の才能を軸に据えた専門教育プログラムを提供します。
+              詰め込み教育ではなく、「どう学ぶか」を徹底的に問い直した独自カリキュラムが、ちくわ学園の誇りです。
+            </p>
+          </div>
+
+          <!-- 校歌セクション（若干の淫夢テイスト） -->
+          <div class="about__song" aria-label="ちくわ学園 校歌">
+            <div class="song-card">
+              <p class="song-card__label">🎵 ちくわ学園 校歌</p>
+              <div class="song-card__lyrics">
+                <p>
+                  たっかく 天に そびえよ ちくわ<br />
+                  田所の大地に 根を張れ 若葉よ<br />
+                  知識は剣だ 正々堂々と<br />
+                  <em>「なあ、ちょっと待って聞いてくれよ……」</em><br />
+                  夢を持て 限界なんてないから<br />
+                  ゾウもきりんも うさぎも一緒に<br />
+                  ちくわの空へ 今 飛び立て——！
+                </p>
+              </div>
+              <p class="song-card__note">※作詞：田所法人ちくわ学園 学長室</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== SERVICES（特徴） ===== -->
+    <section class="services section section--alt" id="services" aria-labelledby="services-heading">
+      <div class="container">
+        <div class="section-header">
+          <p class="section-eyebrow">Why Chikuwa</p>
+          <h2 class="section-title" id="services-heading">ちくわ学園が選ばれる理由</h2>
+        </div>
+
+        <ul class="services__grid" role="list">
+          <li class="service-card js-reveal">
+            <div class="service-card__icon" aria-hidden="true">🧠</div>
+            <h3 class="service-card__title">IQ特化プログラム</h3>
+            <p class="service-card__desc">認知能力・論理思考・記憶力を体系的に伸ばす独自カリキュラム。うさぎさんクラスではIQ100以上の児童に最適化した高度な教育を提供します。</p>
+          </li>
+          <li class="service-card js-reveal">
+            <div class="service-card__icon" aria-hidden="true">🌏</div>
+            <h3 class="service-card__title">3か国語教育</h3>
+            <p class="service-card__desc">日本語・英語・韓国語を幼児期から自然習得。きりんさんクラスでは将来の外交官・国際人材育成を見据えたカリキュラムを実施します。</p>
+          </li>
+          <li class="service-card js-reveal">
+            <div class="service-card__icon" aria-hidden="true">👩‍🏫</div>
+            <h3 class="service-card__title">厳選された教師陣</h3>
+            <p class="service-card__desc">英検1級・漢字検定1級・ITパスポート・日商簿記1級など高度な資格を持つ精鋭スタッフ。ALTは英米西豪の出身者が担当。</p>
+          </li>
+          <li class="service-card js-reveal">
+            <div class="service-card__icon" aria-hidden="true">📊</div>
+            <h3 class="service-card__title">定期的な能力評価</h3>
+            <p class="service-card__desc">学期ごとに認知・語学・社会性を多角的に評価。保護者への詳細レポートで成長を可視化し、家庭と連携した教育を実現します。</p>
+          </li>
+          <li class="service-card js-reveal">
+            <div class="service-card__icon" aria-hidden="true">🏆</div>
+            <h3 class="service-card__title">全国大会実績多数</h3>
+            <p class="service-card__desc">幼児知育・英語スピーチ・語学オリンピックなど、在園中から全国大会に参加。卒園後も難関小学校への進学実績を誇ります。</p>
+          </li>
+          <li class="service-card js-reveal">
+            <div class="service-card__icon" aria-hidden="true">🤝</div>
+            <h3 class="service-card__title">保護者サポート体制</h3>
+            <p class="service-card__desc">個別面談・オンライン相談・保護者向け勉強会を定期開催。ご家庭の教育方針と連携し、子どもの才能を家庭でも伸ばせるよう支援します。</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ===== CLASSES ===== -->
+    <section class="classes section" id="classes" aria-labelledby="classes-heading">
+      <div class="container">
+        <div class="section-header">
+          <p class="section-eyebrow">Our Classes</p>
+          <h2 class="section-title" id="classes-heading">クラス紹介</h2>
+          <p class="section-desc">子ども一人ひとりの可能性を最大化する、3つの専門クラスをご用意しています。</p>
+        </div>
+
+        <div class="classes__grid">
+
+          <!-- うさぎさんクラス -->
+          <article class="class-card class-card--rabbit js-reveal" aria-labelledby="class-rabbit">
+            <div class="class-card__header">
+              <span class="class-card__emoji" aria-hidden="true">🐇</span>
+              <div>
+                <p class="class-card__label">IQ特化クラス</p>
+                <h3 class="class-card__title" id="class-rabbit">うさぎさんクラス</h3>
+              </div>
+            </div>
+            <div class="class-card__tag-row" aria-label="対象：IQ100以上">
+              <span class="class-tag">IQ 100以上</span>
+              <span class="class-tag">論理思考</span>
+              <span class="class-tag">超高度教育</span>
+            </div>
+            <p class="class-card__desc">
+              IQ100以上の「最高傑作の人」を育てるために設計された、ちくわ学園最上位クラス。
+              認知科学・論理学・数理思考を軸に、幼児期からトップレベルの知性を育みます。
+            </p>
+            <ul class="class-card__points" aria-label="特徴">
+              <li>論理思考・記憶術の専門プログラム</li>
+              <li>英才教育認定カリキュラム準拠</li>
+              <li>月1回の知能評価とフィードバック</li>
+            </ul>
+          </article>
+
+          <!-- ゾウさんクラス -->
+          <article class="class-card class-card--elephant js-reveal" aria-labelledby="class-elephant">
+            <div class="class-card__header">
+              <span class="class-card__emoji" aria-hidden="true">🐘</span>
+              <div>
+                <p class="class-card__label">標準知能 × 高度教育</p>
+                <h3 class="class-card__title" id="class-elephant">ゾウさんクラス</h3>
+              </div>
+            </div>
+            <div class="class-card__tag-row" aria-label="対象：IQ80前後">
+              <span class="class-tag">IQ 80前後</span>
+              <span class="class-tag">応用力重視</span>
+              <span class="class-tag">東大超えカリキュラム</span>
+            </div>
+            <p class="class-card__desc">
+              IQ80と平均的でも、現段階の東京大学の知能水準を上回る教育内容を提供。
+              「平均」を言い訳にしない——ゾウの歩みは遅くとも、確実に頂点へ辿り着く。
+            </p>
+            <ul class="class-card__points" aria-label="特徴">
+              <li>反復×応用の独自学習メソッド</li>
+              <li>個別指導ウィークリー実施</li>
+              <li>苦手分野の徹底サポート体制</li>
+            </ul>
+          </article>
+
+          <!-- きりんさんクラス -->
+          <article class="class-card class-card--giraffe js-reveal" aria-labelledby="class-giraffe">
+            <div class="class-card__header">
+              <span class="class-card__emoji" aria-hidden="true">🦒</span>
+              <div>
+                <p class="class-card__label">国際特化クラス</p>
+                <h3 class="class-card__title" id="class-giraffe">きりんさんクラス</h3>
+              </div>
+            </div>
+            <div class="class-card__tag-row" aria-label="対象：グローバル志向">
+              <span class="class-tag">日本語</span>
+              <span class="class-tag">英語</span>
+              <span class="class-tag">韓国語</span>
+              <span class="class-tag">将来の外交官</span>
+            </div>
+            <p class="class-card__desc">
+              日本語・英語・韓国語の3か国語を不自由なく話せる国際人材を育成。
+              将来の外交官・国際ビジネスリーダーへの登竜門として、世界の舞台を見据えた教育を実施します。
+            </p>
+            <ul class="class-card__points" aria-label="特徴">
+              <li>ネイティブALTとの少人数会話授業</li>
+              <li>韓国語ネイティブ講師常駐</li>
+              <li>国際理解・文化交流プログラム</li>
+            </ul>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== RESULTS / ポートフォリオ ===== -->
+    <section class="results section section--alt" id="results" aria-labelledby="results-heading">
+      <div class="container">
+        <div class="section-header">
+          <p class="section-eyebrow">Our Results</p>
+          <h2 class="section-title" id="results-heading">実績・卒園後の進路</h2>
+          <p class="section-desc">ちくわ学園が誇る、卒園生たちの輝かしい足跡です。</p>
+        </div>
+
+        <div class="results__grid" role="list">
+          <div class="result-item js-reveal" role="listitem">
+            <div class="result-item__inner">
+              <div class="result-item__front">
+                <span class="result-emoji" aria-hidden="true">🎓</span>
+                <p class="result-label">難関小学校合格</p>
+              </div>
+              <div class="result-item__back">
+                <p>慶應・早稲田・国立附属小など、各難関校への合格実績多数。在園中の教育が進学後の土台に。</p>
+              </div>
+            </div>
+          </div>
+          <div class="result-item js-reveal" role="listitem">
+            <div class="result-item__inner">
+              <div class="result-item__front">
+                <span class="result-emoji" aria-hidden="true">🏅</span>
+                <p class="result-label">全国大会 金賞受賞</p>
+              </div>
+              <div class="result-item__back">
+                <p>幼児英語スピーチ全国大会にて3年連続金賞を受賞。きりんクラスの語学力は折り紙付き。</p>
+              </div>
+            </div>
+          </div>
+          <div class="result-item js-reveal" role="listitem">
+            <div class="result-item__inner">
+              <div class="result-item__front">
+                <span class="result-emoji" aria-hidden="true">🌐</span>
+                <p class="result-label">海外姉妹校 交流</p>
+              </div>
+              <div class="result-item__back">
+                <p>英国・韓国の姉妹校との年1回の国際交流プログラムを実施。本物の「使える語学力」を育てます。</p>
+              </div>
+            </div>
+          </div>
+          <div class="result-item js-reveal" role="listitem">
+            <div class="result-item__inner">
+              <div class="result-item__front">
+                <span class="result-emoji" aria-hidden="true">📈</span>
+                <p class="result-label">IQ向上率 平均+18</p>
+              </div>
+              <div class="result-item__back">
+                <p>入園から卒園までのIQ平均向上値は+18ポイント。科学的根拠に基づくカリキュラムの成果です。</p>
+              </div>
+            </div>
+          </div>
+          <div class="result-item js-reveal" role="listitem">
+            <div class="result-item__inner">
+              <div class="result-item__front">
+                <span class="result-emoji" aria-hidden="true">🏆</span>
+                <p class="result-label">知育コンテスト 優勝</p>
+              </div>
+              <div class="result-item__back">
+                <p>全国幼児知育選手権で最優秀賞受賞。うさぎクラスの卒園生が3名入賞。</p>
+              </div>
+            </div>
+          </div>
+          <div class="result-item js-reveal" role="listitem">
+            <div class="result-item__inner">
+              <div class="result-item__front">
+                <span class="result-emoji" aria-hidden="true">💬</span>
+                <p class="result-label">保護者満足度 98%</p>
+              </div>
+              <div class="result-item__back">
+                <p>在園中の保護者アンケートで満足度98%を記録。教育の質と先生のサポート体制が高く評価されています。</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== VOICE / 保護者の声 ===== -->
+    <section class="voice section" id="voice" aria-labelledby="voice-heading">
+      <div class="container">
+        <div class="section-header">
+          <p class="section-eyebrow">Testimonials</p>
+          <h2 class="section-title" id="voice-heading">保護者の声</h2>
+        </div>
+
+        <div class="voice__grid">
+
+          <blockquote class="voice-card js-reveal">
+            <div class="voice-card__body">
+              <p>「うさぎクラスに入れて本当に良かったです。入園前は読み書きも怪しかった息子が、いまや自分で本を読み始めて……田所先生、ありがとうございます（泣）」</p>
+            </div>
+            <footer class="voice-card__footer">
+              <span class="voice-card__avatar" aria-hidden="true">👩</span>
+              <div>
+                <cite class="voice-card__name">A.K. 様（30代・主婦）</cite>
+                <p class="voice-card__class">うさぎさんクラス 保護者</p>
+              </div>
+            </footer>
+          </blockquote>
+
+          <blockquote class="voice-card js-reveal">
+            <div class="voice-card__body">
+              <p>「正直、半信半疑でしたが、きりんクラスに入れてから娘が英語と韓国語で会話するようになりました。外交官になりたいって言い始めていて、親として鼻が高いです。」</p>
+            </div>
+            <footer class="voice-card__footer">
+              <span class="voice-card__avatar" aria-hidden="true">👨</span>
+              <div>
+                <cite class="voice-card__name">T.M. 様（40代・会社員）</cite>
+                <p class="voice-card__class">きりんさんクラス 保護者</p>
+              </div>
+            </footer>
+          </blockquote>
+
+          <blockquote class="voice-card js-reveal">
+            <div class="voice-card__body">
+              <p>「ゾウクラスは『IQが低いから』と諦めさせない教育方針が素晴らしい。息子は今も東大より賢いかもしれないと思えるくらい成長しました（笑）」</p>
+            </div>
+            <footer class="voice-card__footer">
+              <span class="voice-card__avatar" aria-hidden="true">👩</span>
+              <div>
+                <cite class="voice-card__name">S.N. 様（30代・看護師）</cite>
+                <p class="voice-card__class">ゾウさんクラス 保護者</p>
+              </div>
+            </footer>
+          </blockquote>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== FAQ ===== -->
+    <section class="faq section section--alt" id="faq" aria-labelledby="faq-heading">
+      <div class="container">
+        <div class="section-header">
+          <p class="section-eyebrow">FAQ</p>
+          <h2 class="section-title" id="faq-heading">よくあるご質問</h2>
+        </div>
+
+        <dl class="faq__list">
+
+          <div class="faq-item js-reveal">
+            <dt class="faq-item__q">
+              <button class="faq-item__btn" aria-expanded="false">
+                <span>入園の条件はありますか？</span>
+                <span class="faq-item__icon" aria-hidden="true">＋</span>
+              </button>
+            </dt>
+            <dd class="faq-item__a" hidden>
+              <p>入園にあたってのIQ制限はございません。ただし、各クラスの特性に合わせた入園前のカウンセリングを実施し、最適なクラスをご提案しております。まずはお気軽にお問い合わせください。</p>
+            </dd>
+          </div>
+
+          <div class="faq-item js-reveal">
+            <dt class="faq-item__q">
+              <button class="faq-item__btn" aria-expanded="false">
+                <span>月謝・費用について教えてください。</span>
+                <span class="faq-item__icon" aria-hidden="true">＋</span>
+              </button>
+            </dt>
+            <dd class="faq-item__a" hidden>
+              <p>費用はクラスおよびオプションプログラムにより異なります。詳細はお問い合わせフォームよりご請求いただくか、見学時にご説明いたします。補助金・助成金の活用についても個別にご相談承ります。</p>
+            </dd>
+          </div>
+
+          <div class="faq-item js-reveal">
+            <dt class="faq-item__q">
+              <button class="faq-item__btn" aria-expanded="false">
+                <span>ALTの先生はどのような方ですか？</span>
+                <span class="faq-item__icon" aria-hidden="true">＋</span>
+              </button>
+            </dt>
+            <dd class="faq-item__a" hidden>
+              <p>英国・米国・スペイン・オーストラリア出身のネイティブスピーカーが担当しています。全員が日本在住で、日本の文化・生活に精通しており、宗教上の問題がないことを確認の上採用しております。</p>
+            </dd>
+          </div>
+
+          <div class="faq-item js-reveal">
+            <dt class="faq-item__q">
+              <button class="faq-item__btn" aria-expanded="false">
+                <span>見学・体験入園はできますか？</span>
+                <span class="faq-item__icon" aria-hidden="true">＋</span>
+              </button>
+            </dt>
+            <dd class="faq-item__a" hidden>
+              <p>はい、随時受け付けております。1日体験入園（無料）も実施しております。お子さまと一緒に実際の授業の雰囲気をご体感ください。お問い合わせフォームよりご予約ください。</p>
+            </dd>
+          </div>
+
+          <div class="faq-item js-reveal">
+            <dt class="faq-item__q">
+              <button class="faq-item__btn" aria-expanded="false">
+                <span>クラスの変更は途中でできますか？</span>
+                <span class="faq-item__icon" aria-hidden="true">＋</span>
+              </button>
+            </dt>
+            <dd class="faq-item__a" hidden>
+              <p>学期末のタイミングで、定期評価の結果をもとにクラス変更をご相談できます。お子さまの成長に合わせた最適なクラス配置を常に心がけております。</p>
+            </dd>
+          </div>
+
+        </dl>
+      </div>
+    </section>
+
+    <!-- ===== RECRUIT 採用情報 ===== -->
+    <section class="recruit section" id="recruit" aria-labelledby="recruit-heading">
+      <div class="container">
+        <div class="section-header">
+          <p class="section-eyebrow">Recruitment</p>
+          <h2 class="section-title" id="recruit-heading">採用情報</h2>
+          <p class="section-desc">ちくわ学園の教育理念に共感し、次世代を育てる情熱をお持ちの方を募集しています。</p>
+        </div>
+
+        <div class="recruit__grid">
+          <div class="recruit-card js-reveal">
+            <h3 class="recruit-card__title">📋 募集要項</h3>
+            <table class="recruit-table" aria-label="採用条件">
+              <tbody>
+                <tr>
+                  <th scope="row">年齢</th>
+                  <td>20歳以上50歳未満の方</td>
+                </tr>
+                <tr>
+                  <th scope="row">性別</th>
+                  <td>男女不問</td>
+                </tr>
+                <tr>
+                  <th scope="row">国籍</th>
+                  <td>日本国籍の方（ALT除く）</td>
+                </tr>
+                <tr>
+                  <th scope="row">必須資格<br/>（下記いずれか）</th>
+                  <td>
+                    英検1級 / 漢字検定1級 /<br />
+                    ITパスポート / 日商簿記1級
+                  </td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+
+          <div class="recruit-card js-reveal">
+            <h3 class="recruit-card__title">🌍 ALT採用について</h3>
+            <p class="recruit-card__desc">
+              外国語指導助手（ALT）は以下の出身国の方を対象に採用しています。<br /><br />
+              <strong>対象国：</strong>イギリス・アメリカ・スペイン・オーストラリア<br /><br />
+              <strong>条件：</strong>日本在住であること、および日本での生活において宗教上の問題がないこと。<br /><br />
+              教育経験をお持ちの方は優遇いたします。
+            </p>
+          </div>
+        </div>
+
+        <div class="recruit__cta">
+          <p>まずはお気軽にエントリーフォームよりご連絡ください。</p>
+          <a href="#contact" class="btn btn--primary btn--lg">採用エントリーはこちら</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== CONTACT お問い合わせ ===== -->
+    <section class="contact section section--alt" id="contact" aria-labelledby="contact-heading">
+      <div class="container">
+        <div class="section-header">
+          <p class="section-eyebrow">Contact</p>
+          <h2 class="section-title" id="contact-heading">お問い合わせ</h2>
+          <p class="section-desc">見学のご予約・入園のご相談・採用エントリーはこちらからどうぞ。</p>
+        </div>
+
+        <div class="contact__inner">
+          <form class="contact-form" id="contactForm" novalidate aria-label="お問い合わせフォーム">
+            <div class="form-group">
+              <label class="form-label" for="name">お名前 <span class="form-required" aria-label="必須">必須</span></label>
+              <input class="form-input" type="text" id="name" name="name" placeholder="田所 太郎" autocomplete="name" required aria-required="true" />
+              <span class="form-error" role="alert" aria-live="polite"></span>
+            </div>
+            <div class="form-group">
+              <label class="form-label" for="email">メールアドレス <span class="form-required" aria-label="必須">必須</span></label>
+              <input class="form-input" type="email" id="email" name="email" placeholder="example@chikuwa.jp" autocomplete="email" required aria-required="true" />
+              <span class="form-error" role="alert" aria-live="polite"></span>
+            </div>
+            <div class="form-group">
+              <label class="form-label" for="inquiry-type">お問い合わせ種別</label>
+              <select class="form-select" id="inquiry-type" name="inquiry-type">
+                <option value="">選択してください</option>
+                <option value="visit">見学・体験入園</option>
+                <option value="admission">入園について</option>
+                <option value="recruit">採用エントリー</option>
+                <option value="other">その他</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label class="form-label" for="message">メッセージ <span class="form-required" aria-label="必須">必須</span></label>
+              <textarea class="form-textarea" id="message" name="message" placeholder="お気軽にご相談ください。" rows="5" required aria-required="true"></textarea>
+              <span class="form-error" role="alert" aria-live="polite"></span>
+            </div>
+            <div class="form-group form-group--submit">
+              <button type="submit" class="btn btn--primary btn--lg btn--full">送信する</button>
+            </div>
+            <p id="formSuccess" class="form-success" hidden>✅ 送信が完了しました。2〜3営業日以内にご連絡いたします。</p>
+          </form>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer" role="contentinfo">
+    <div class="container">
+      <div class="footer__grid">
+        <div class="footer__brand">
+          <p class="footer__logo">🌸 ちくわ学園</p>
+          <p class="footer__tagline">田所法人 / （株）田所大田</p>
+          <p class="footer__addr">〒114-5144 東京都台東区松が谷2-24-2</p>
+          <p class="footer__tel">TEL: 114-1134-5140</p>
+        </div>
+
+        <nav class="footer__nav" aria-label="フッターナビゲーション">
+          <p class="footer__nav-title">サイトマップ</p>
+          <ul class="footer__nav-list">
+            <li><a href="#about">学園について</a></li>
+            <li><a href="#classes">クラス紹介</a></li>
+            <li><a href="#results">実績</a></li>
+            <li><a href="#voice">保護者の声</a></li>
+            <li><a href="#faq">FAQ</a></li>
+            <li><a href="#recruit">採用情報</a></li>
+            <li><a href="#contact">お問い合わせ</a></li>
+          </ul>
+        </nav>
+
+        <div class="footer__classes">
+          <p class="footer__nav-title">クラス一覧</p>
+          <ul class="footer__nav-list">
+            <li>🐇 うさぎさんクラス（IQ特化）</li>
+            <li>🐘 ゾウさんクラス（高度教育）</li>
+            <li>🦒 きりんさんクラス（国際特化）</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer__bottom">
+        <p class="footer__copy">&copy; 2024 田所法人ちくわ学園 / （株）田所大田. All Rights Reserved.</p>
+        <ul class="footer__policy">
+          <li><a href="#">プライバシーポリシー</a></li>
+          <li><a href="#">利用規約</a></li>
+        </ul>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
